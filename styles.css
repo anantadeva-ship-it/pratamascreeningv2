@@ -26,7 +26,7 @@ dialog{width:min(490px,calc(100vw - 30px));padding:0;background:#101923;color:va
 @media(max-width:760px){
   html{scroll-behavior:smooth;scroll-padding-top:64px}
   body{font-size:14px}
-  .layout main{padding:0 12px calc(94px + env(safe-area-inset-bottom));width:100%}
+  .layout main{padding:0 12px calc(106px + env(safe-area-inset-bottom));width:100%}
   .sidebar{display:none}
   .topbar{position:sticky;top:0;z-index:20;height:56px;justify-content:space-between;gap:8px;background:#080e15;border-bottom:1px solid var(--line)}
   .mobile-brand{display:block;white-space:nowrap;color:#e9c46d;font:700 11px 'DM Mono',monospace;letter-spacing:.6px}
@@ -129,8 +129,8 @@ dialog{width:min(490px,calc(100vw - 30px));padding:0;background:#101923;color:va
   .method p,.warning p{font-size:10px;line-height:1.5}
   footer{gap:8px;padding:14px 2px 0;font-size:7px;line-height:1.4}
   footer span:last-child{text-align:right}
-  .mobile-market-nav{position:fixed;right:0;bottom:0;left:0;z-index:30;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding:6px 8px calc(6px + env(safe-area-inset-bottom));border-top:1px solid #283440;background:#0c141dF2;backdrop-filter:blur(14px)}
-  .mobile-market-nav button{display:flex;min-width:0;min-height:49px;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:1px solid transparent;border-radius:7px;background:transparent;color:#8795a0;cursor:pointer}
+  .mobile-market-nav{position:fixed;right:0;bottom:0;left:0;z-index:30;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,40px);gap:3px;padding:4px 8px calc(4px + env(safe-area-inset-bottom));border-top:1px solid #283440;background:#0c141dF2;backdrop-filter:blur(14px)}
+  .mobile-market-nav button{display:flex;min-width:0;min-height:0;flex-direction:column;align-items:center;justify-content:center;gap:1px;border:1px solid transparent;border-radius:6px;background:transparent;color:#8795a0;cursor:pointer}
   .mobile-market-nav button>span{font:600 13px 'DM Mono',monospace}
   .mobile-market-nav button>small{overflow:hidden;max-width:100%;font:7px 'DM Mono',monospace;letter-spacing:.3px;text-overflow:ellipsis;white-space:nowrap}
   .mobile-market-nav button.selected{border-color:#51452f;background:#29261f;color:#f0c86f}
